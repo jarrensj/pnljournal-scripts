@@ -24,7 +24,7 @@ These scripts save to [pnljournal](https://www.pnljournal.com), so the user need
 
 ## Importing from a broker
 
-If there's a script for it, like Kalshi and Polymarket US, use the script. If not, help the user with the guide for their broker, like [Webull](guides/webull.md) or [thinkorswim](guides/thinkorswim.md), and follow [the rules for importing trades](guides/importing-trades.md). Those rules work for other brokers too, with a file the user exports.
+If there's a script for it, like Kalshi and Polymarket US, use the script. If not, help the user with the guide for their broker, like [Webull](guides/webull.md), [thinkorswim](guides/thinkorswim.md) or [Robinhood](guides/robinhood.md), and follow [the rules for importing trades](guides/importing-trades.md). Those rules work for other brokers too, with a file the user exports.
 
 ## Before every commit
 

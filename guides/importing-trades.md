@@ -1,6 +1,6 @@
 # Importing trades: rules for AI agents
 
-For importing closed trades from a broker when there's no script for it, using the broker's MCP server or a file the user exported. Guides: [Webull](webull.md), [thinkorswim](thinkorswim.md).
+For importing closed trades from a broker when there's no script for it, using the broker's MCP server or a file the user exported. Guides: [Webull](webull.md), [thinkorswim](thinkorswim.md), [Robinhood](robinhood.md).
 
 ## Reading
 

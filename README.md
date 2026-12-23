@@ -36,7 +36,7 @@ No script needed: your agent reads your trades and logs them through pnljournal'
 | --- | --- |
 | [Webull](guides/webull.md) | Webull's own MCP server |
 | [thinkorswim](guides/thinkorswim.md) | A file you export |
-| [Robinhood](https://www.pnljournal.com/docs/robinhood) | Robinhood's own MCP server |
+| [Robinhood](guides/robinhood.md) | Robinhood's own MCP server |
 
 Use another broker? Export your trades to a file, and have your agent follow [these rules](guides/importing-trades.md).
 
