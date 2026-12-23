@@ -1,0 +1,20 @@
+# Keys. Keep them outside this folder anyway.
+.env*
+*.env
+!.env.example
+*.key
+*.pem
+*.p8
+*.p12
+kalshi*.txt
+polymarket*.txt
+*secret*
+*private*key*
+
+# Trades exported from a broker. Keep them outside this folder too.
+*.csv
+
+# Other
+node_modules/
+*.log
+.DS_Store
