@@ -25,6 +25,7 @@ Never paste a key into the chat. Your agent makes a file for your keys, and you 
 | --- | --- |
 | [import-bets](import-bets) | Imports your closed Kalshi and Polymarket US bets |
 | [import-swaps](import-swaps) | Imports token trades from your Ethereum and Base wallets |
+| [import-solana](import-solana) | Imports token trades from your Solana wallets |
 
 Scripts run on your own computer, and your AI agent can run them for you. Open a script's folder to see how.
 
