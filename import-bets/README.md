@@ -77,7 +77,7 @@ Open it in a text editor and paste each key right after its `=`, with no quotes.
 
 ## Use it with Grok Bot (Kalshi only)
 
-[Grok Bot](https://docs.grok.com/grok-bot/computer-and-apps) can run the script for you, but on its own cloud computer instead of yours. Running it [on your computer](#run-it-with-your-agent) is safer.
+Some people who use pnljournal run this script with their own [Grok Bot](https://docs.grok.com/grok-bot/computer-and-apps). This shows how they can do it, and isn't a recommendation from pnljournal or this repo. Grok Bot runs the script on its own cloud computer instead of yours, so running it [on your computer](#run-it-with-your-agent) is safer.
 
 > [!CAUTION]
 > **This is at your own risk.** It puts your keys on a service that isn't yours, and that this repo and pnljournal don't control or endorse.
