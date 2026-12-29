@@ -26,7 +26,7 @@ Never paste a key into the chat. Your agent makes a file for your keys, and you 
 | [import-bets](import-bets) | Imports your closed Kalshi and Polymarket US bets |
 | [import-swaps](import-swaps) | Imports token trades from your Ethereum and Base wallets |
 
-Scripts run on your own computer, and your AI agent can run them for you. Open a script's folder to see how.
+Scripts run on your own computer, and your AI agent can run them for you. Open a script's folder to see how. Some people run import-bets [with their own Grok Bot](import-bets#use-it-with-grok-bot-kalshi-only), for Kalshi only. That isn't a recommendation: it puts your keys on Grok Bot's cloud computer, so read the warning there first.
 
 ## Guides
 
